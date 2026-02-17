@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Get Started</title>
+
+    <!-- Load CSS dependencies -->
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/header.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/footer.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/get-started.css') }}">
+
+    <!-- Load JavaScript dependencies -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
+    <script
+            src="https://code.jquery.com/jquery-3.3.1.js"
+            integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+            crossorigin="anonymous">
+    </script>
+
+</head>
+<body>
+
+    <!-- Start header -->
+    <div id="header_home">
+        {% include 'header.html' %}
+    </div>
+    <!-- End header -->
+
+    <div id="page_content">
+        <section id="app_section" class="white_section get-started-section normal-padding">
+            <h3 class="home_title">1. Download and install Cryptomancy</h3>
+            <div id="app_section-parent">
+                <div>
+                    <h4>System requirements</h4>
+                    <ul id="system-requirements">
+                        <li>Android API version 19 to current</li>
+                        <li>25 Mb of free space</li>
+                        <li>Internet access</li>
+                    </ul>
+                </div>
+                <div class="download-div">
+                    <a id="download-button" class="download-button" href="{{ url_for('static', filename='download/Cryptomancy_v1.0.0.apk') }}" download="Cryptomancy_v1.0.0.apk">Download</a>
+                    <p id="app-version">Cryptomancy version alpha 1.0.0</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="first-opening" class="grey_section get-started-section">
+            <h3 class="home_title">2. Open the Cryptomancy for the first time</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/first-opening-view.png') }}" alt="First opening view">
+                <p>
+                    Please make sure that you have internet connection when you open the application for the first time. The first download process should not be interrupted and might take up to 30 seconds depending on your internet speed.
+                </p>
+            </div>
+        </section>
+
+        <section id="expand-cardview" class="white_section get-started-section">
+            <h3 class="home_title">3. Home page and card expansion</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/cardview-expansion.png') }}" alt="Cardview expansion">
+                <p>
+                    Cryptomancy will automatically pre-load the ten cryptocurrencies with the highest market capitalization in your dashboard. Pressing on the individual cryptocurrency card will expand it to display detailed financial information.
+                </p>
+            </div>
+        </section>
+
+        <section id="crypto-addition" class="grey_section get-started-section">
+            <h3 class="home_title">4. New cryptocurrency selection</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/add-crypto-view.png') }}" alt="Add a new cryptocurrency">
+                <p>
+                    Add new cryptocurrencies by typing a name or symbol in the searchbar.
+                </p>
+            </div>
+        </section>
+
+        <section id="order-addition" class="white_section get-started-section">
+            <h3 class="home_title">5. Add an order manually</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/add-manual-order.png') }}" alt="Add a new order">
+                <p>
+                    Manually add any order you placed to track your performance.
+                </p>
+            </div>
+        </section>
+
+        <section id="platform-addition" class="grey_section get-started-section">
+            <h3 class="home_title">6. Connection to an external trading platform</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/add-crypto-view.png') }}" alt="Select a platform">
+                <p>
+                    Add API details to download trades from an external platform.
+                </p>
+            </div>
+        </section>
+
+        <section id="platform-order-sync" class="white_section get-started-section">
+            <h3 class="home_title">7. Synchronize trades</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/platform-order-sync.png') }}" alt="Synchronize trades from platform">
+                <p>
+                    Press Synchronize to synchronize your trading platform wallet and add your trades to the App.
+                </p>
+            </div>
+        </section>
+
+        <section id="wallet-performance" class="grey_section get-started-section">
+            <h3 class="home_title">8. Visualize your wallet performance</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/visualize-performance.png') }}" alt="Show wallet performance">
+                <p>
+                    Once your trades have been added, charts and metrics showing your wallet performance will be displayed.
+                </p>
+            </div>
+        </section>
+
+        <section id="add-market-notification" class="white_section get-started-section">
+            <h3 class="home_title">9. Add notifications</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/add-market-notification.png') }}" alt="Add market notifications">
+                <p>
+                    Configure notifications to precisely track specific metrics from your preferred assets.
+                </p>
+            </div>
+        </section>
+
+        <section id="dashboard-customization1" class="grey_section get-started-section">
+            <h3 class="home_title">10. Customize your environment</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/dashboard-customization.png') }}" alt="Customize your environment">
+                <p>
+                    Cryptomancy is highly customizable. Order your dashboard based on your favorite metric.
+                </p>
+            </div>
+        </section>
+
+        <section id="dashboard-customization2" class="white_section get-started-section">
+            <h3 class="home_title">11. Display only your metrics of interest</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/dashboard-metric-selection.png') }}" alt="Customize your environment">
+                <p>
+                    You can show or hide every metric available in the dashboard from the Settings and thereby optimize the focus of your dashboard.
+                </p>
+            </div>
+        </section>
+
+        <section id="base-currency-selection" class="grey_section get-started-section">
+            <h3 class="home_title">12. Choose the base currency</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/base-currency-selection.png') }}" alt="Choose your base currency">
+                <p>
+                    You can select in which base currency you want to display the cryptocurrency price and metrics.
+                </p>
+            </div>
+        </section>
+
+        <section id="delete-dashboard-elements" class="white_section get-started-section">
+            <h3 class="home_title">13. Delete functionality</h3>
+            <div class="tutorial-text">
+                <img src="{{ url_for('static', filename='img/delete-dashboard-elements.png') }}" alt="Delete dashboard elements">
+                <p>
+                    Added an unwanted element ? Just remove it in a swipe !
+                </p>
+            </div>
+        </section>
+
+        <!-- Start footer -->
+        <section id="footer">
+            {% include 'footer.html' %}
+        </section>
+        <!-- End footer -->
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,349 @@
+#page_content {
+
+}
+
+.white_section {
+    width: 100%;
+    padding: 50px;
+}
+
+.grey_section {
+    width: 100%;
+    padding: 50px;
+    background-color: #f5f5f7;
+    /*
+    darker gray: #d2d2d7
+     */
+}
+
+#header-image {
+    width: 100%;
+    height: 850px;
+}
+
+#header-image-text {
+    text-align: center;
+    color: white;
+    z-index: 50;
+    position: absolute;
+    top: 150px;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+}
+
+#mockup-home {
+    text-align: center;
+    z-index: 50;
+    position: absolute;
+    top: 375px;
+    left: 50%;
+    -webkit-transform: translateX(-50%);
+    transform: translateX(-50%);
+}
+
+#phone-mockup1 {
+    width: 250px;
+}
+
+#phone-mockup2 {
+    display: none;
+}
+
+#why_app_section {
+    margin-top: 100px;
+}
+
+#why_app_section p {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-top: 20px;
+    margin-right: 25px;
+    margin-left: 25px;
+    text-align: justify;
+    color: #514680;
+}
+
+#why_app_section h4 {
+    color: #514680;
+}
+
+#app_section {
+    color: #514680;
+}
+
+#app_section div h4 {
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+#app_section-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+#app_section-parent div {
+    margin: 0 auto;
+}
+
+#system-requirements {
+    text-align: left;
+    list-style: circle;
+}
+
+.home_title {
+    text-align: center;
+    color: #514680;
+}
+
+#four-pillars {
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+#four-pillars div {
+    text-align: center;
+    width: 100%;
+    padding-top: 30px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    box-shadow: 3px 4px 8px 0px rgba(0,0,0,0.4);
+    -webkit-box-shadow: 3px 4px 8px 0px rgba(0,0,0,0.4);
+    -moz-box-shadow: 3px 4px 8px 0px rgba(0,0,0,0.4);
+}
+
+#four-pillars div:hover {
+    background-color: #f5f5f7;
+}
+
+#four-pillars div p {
+    text-align: center;
+    margin: 0;
+}
+
+.pillar-icon {
+    width: 50px;
+    height: 50px;
+    margin-bottom: 20px;
+}
+
+.download-button {
+    padding: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border-radius: 5px;
+    background-color: #8170CC;
+    border: none;
+    width: 200px;
+    margin: 0 auto;
+    display: block;
+    text-align: center;
+}
+
+.download-button:hover,
+.download-button:active,
+.download-button:focus,
+.download-button.active {
+    background-color: #514680;
+}
+
+.download-button.active:hover {
+    background-color: #8170CC;
+}
+
+#app-version {
+    margin-top: 5px;
+    margin-bottom: 0px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.download-div {
+    padding-top: 40px;
+}
+
+#tutorial-link {
+    text-align: justify;
+    margin-top: 30px;
+}
+
+#tutorial-link a {
+    outline: none;
+    text-decoration: none;
+    color: #8170CC;
+}
+
+#support_section ul {
+    margin-top: 30px;
+    color: #514680;
+    text-align: justify;
+}
+
+#support_section ul li a {
+    outline: none;
+    text-decoration: none;
+    color: #8170CC;
+}
+
+#support_section-parent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+#support_section-parent div {
+    margin: 0 auto;
+}
+
+#download-button {
+    text-decoration: none;
+    color: white;
+}
+
+#donate-button {
+    text-decoration: none;
+    color: white;
+}
+
+@media (min-width: 896px){
+    #header-image {
+        height: 750px;
+    }
+
+    #phone-mockup1 {
+        width: 220px;
+    }
+
+    #phone-mockup2 {
+        display: inline;
+        width: 220px;
+    }
+
+    #mockup-home {
+        top: 325px;
+    }
+
+    #why_app_section {
+        margin-top: 100px;
+    }
+
+    #why_app_section p {
+        margin-right: 50px;
+        margin-left: 50px;
+    }
+
+    #four-pillars div {
+        width: 20%;
+    }
+
+    #app_section-parent div {
+        margin: 0;
+        width: 40%;
+    }
+
+}
+
+@media (min-width: 1100px){
+    #header-image {
+        height: 850px;
+    }
+
+    #phone-mockup1 {
+        width: 270px;
+    }
+
+    #phone-mockup2 {
+        display: inline;
+        width: 270px;
+    }
+
+    #mockup-home {
+        top: 325px;
+    }
+
+    #why_app_section p {
+        font-size: 1.25rem;
+        margin-right: 75px;
+        margin-left: 75px;
+    }
+
+    #four-pillars {
+        flex-wrap: nowrap;
+    }
+
+    #four-pillars div {
+        width: 20%;
+    }
+
+    .pillar-icon {
+        width: 75px;
+        height: 75px;
+    }
+
+    #app_section-parent div {
+        width: 30%;
+    }
+
+    #tutorial-link {
+        text-align: center;
+    }
+
+}
+
+@media (min-width: 1500px){
+
+    #header-image {
+        height: 700px;
+    }
+
+    #header-image-text h3 {
+        font-size: 2.25rem;
+    }
+
+    #header-image-text p {
+        font-size: 1.25rem;
+    }
+
+    #header-image-text {
+        width: 550px;
+        text-align: center;
+        color: white;
+        z-index: 50;
+        position: absolute;
+        top: 300px;
+        display: inline-block;
+        left: 20%;
+        -webkit-transform: translateX(-20%);
+        transform: translateX(-20%);
+    }
+
+    #mockup-home {
+        text-align: center;
+        z-index: 50;
+        position: absolute;
+        top: 150px;
+        display: inline-block;
+        left: 60%;
+        -webkit-transform: translateX(-20%);
+        transform: translateX(-20%);
+    }
+
+    #why_app_section p {
+        margin-right: 100px;
+        margin-left: 100px;
+    }
+
+    #app_section-parent div {
+        width: 20%;
+    }
+
+}

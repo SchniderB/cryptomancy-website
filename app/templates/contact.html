@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact</title>
+
+    <!-- Load CSS dependencies -->
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/header.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/footer.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/contact.css') }}">
+
+    <!-- Load JavaScript dependencies -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
+    <script
+            src="https://code.jquery.com/jquery-3.3.1.js"
+            integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+            crossorigin="anonymous">
+    </script>
+
+    <!-- Make header and footer transparent -->
+    <script>
+        $(function() {
+            $('#header').addClass('nav-transparent');  // Set header to transparent when page loaded
+            $("#footer").css("background-color", "rgba(129, 112, 204, 0)");  // Set footer to transparent
+        });
+    </script>
+</head>
+<body>
+
+    <!-- Start header -->
+    <div id="header_home">
+        {% include 'header.html' %}
+    </div>
+    <!-- End header -->
+
+    <div id="contact_page_content">
+        <!-- Start of header image -->
+        <section id="contact-page">
+            <div id="contact-form">
+                <label>
+                    Contact Us
+                </label>
+                <form id="contact-data" method="post" action="javascript:;" onsubmit="submit_message()">
+                    <input id="name" type="text" name="name" placeholder="Name">
+                    <input id="email" type="email" name="email" placeholder="Email">
+                    <input id="subject" type="text" name="subject" placeholder="Subject">
+                    <textarea id="message" name="message" placeholder="Message"></textarea>
+                    <div id="submit-btn-div">
+                        <input id="contact-form-submit" type="submit" name="submit" value="Send">
+                    </div>
+                </form>
+            </div>
+        </section>
+        <!-- End of header image -->
+
+        <!-- Start footer -->
+        <section id="footer">
+            {% include 'footer.html' %}
+        </section>
+        <!-- End footer -->
+    </div>
+
+</body>
+</html>

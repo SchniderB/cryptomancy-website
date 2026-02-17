@@ -1,0 +1,141 @@
+#footer {
+    background-color: #8170CC;
+    color: white;
+    text-decoration: none;
+    width: 100%;
+    padding: 25px 20px 25px 20px;
+    text-align: center;
+}
+
+.social-media-logos {
+    height: 40px;
+    width: 40px;
+    margin: 5px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+
+.footer-links {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links:hover,
+.footer-links:active,
+.footer-links:focus
+.footer-links.active {
+    color: #514680;
+}
+
+.footer-links.active:hover {
+    color: white;
+}
+
+#privacy-link {
+    color: #8170CC;
+}
+
+#privacy-link:hover,
+#privacy-link:active,
+#privacy-link:focus,
+#privacy-link.active {
+    color: #514680;
+}
+
+#privacy-link.active:hover {
+    color: #8170CC;
+}
+
+#cookie-banner {
+    display: none;
+    flex-direction: row;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#cookie-text {
+    display: flex;
+    flex-direction: column;
+}
+
+#cookie-text label {
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+#cookie-text p {
+    text-align: justify;
+}
+
+.accept-cookies {
+    background-color: #5cb85c;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 100px;
+    height: 40px;
+    margin-left: 20px;
+    box-shadow: 0px 0px 7px 2px rgba(0,0,0,0.25);
+    -webkit-box-shadow: 0px 0px 7px 2px rgba(0,0,0,0.25);
+    -moz-box-shadow: 0px 0px 7px 2px rgba(0,0,0,0.25);
+}
+
+.accept-cookies:hover {
+    background-color: #45a049;
+}
+
+#terms-of-use {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 896px){
+    #footer {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    #cookie-banner {
+        padding: 30px;
+    }
+
+    .accept-cookies {
+        margin-left: 5%;
+    }
+
+    #terms-of-use {
+        margin-right: 2rem;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+
+    #copyright {
+        margin-left: 2rem;
+        margin-top: auto;
+        margin-bottom: auto;
+    }
+
+    .social-media-logos {
+        margin: 5px;
+        margin-top: 15px;
+        margin-bottom: 15px;
+    }
+}
+
+@media (min-width: 1100px){
+    #footer {
+        font-size: 17px;
+    }
+}

@@ -1,0 +1,18 @@
+<nav id="header">
+    <input type="checkbox" id="check">
+    <label for="check" class="checkbtn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="36" height="36">
+            <path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z" fill="white"/>
+        </svg>
+    </label>
+    <label class="logo"><a href="{{ url_for('home_page') }}"><img src="{{ url_for('static', filename='img/nav-logo.png') }}" alt="Cryptomancy logo" id="nav-logo">Cryptomancy</a></label>
+    <ul>
+        <li><a href="{{ url_for('home_page') }}" id="home_link">Home</a></li>
+        <li><a href="{{ url_for('get_started') }}" id="get_started_link">Get Started</a></li>
+        <li><a href="{{ url_for('about_us') }}" id="about_us_link">About Us</a></li>
+        <li><a href="{{ url_for('contact_page') }}" id="contact_link">Contact</a></li>
+        <li><a href="{{ url_for('login_page') }}" id="login_link">Log In</a></li>
+    </ul>
+</nav>
+
+<div style="display: none" id="maintenance-auto-activate-div" class="maintenanceMsg">Cryptomancy will be down on Friday, 12 May 2023, from 01:00:00 to 10:00:00 AM CEST. </div>

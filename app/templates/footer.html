@@ -1,0 +1,33 @@
+<script src="{{ url_for('static', filename='js/cookies.js') }}"></script>
+
+<div id="cookie-banner" class="cookie-banner">
+    <div id="cookie-text">
+        <label>This website uses cookies</label>
+        <p>We use cookies to monitor the website traffic and optimize the allocated resources to improve your experience. For more details regarding the cookies, please refer to our <a id="privacy-link" class="footer-links" href="{{ url_for('privacy_policy') }}">Privacy Policy</a>.</p>
+    </div>
+    <button id="accept-cookies" class="accept-cookies">Accept</button>
+</div>
+
+<div id="copyright">Copyright &#169; Cryptomancy 2023</div>
+<div id="social_media">
+    <a href="https://twitter.com/" target="_blank"><img class="social-media-logos" src="{{ url_for('static', filename='img/twitter_logo_white.svg') }}" alt="Twitter white logo"></a>
+    <a href="http://instagram.com/" target="_blank"><img class="social-media-logos" src="{{ url_for('static', filename='img/Instagram_Glyph_White.svg') }}" alt="Instagram white logo"></a>
+</div>
+<div id="terms-of-use">
+    <a class="footer-links" href="{{ url_for('terms_of_use') }}">Terms of use</a>
+    <a class="footer-links" href="{{ url_for('privacy_policy') }}">Privacy policy</a>
+</div>
+
+<script>
+    // Check if the user has already accepted cookies
+    if (!getCookie('cookie_accepted')) {
+        // If not, display the cookie banner
+        document.getElementById('cookie-banner').style.display = 'flex';
+    }
+
+    // Function to accept cookies and hide the banner
+    document.getElementById('accept-cookies').addEventListener('click', function () {
+        setCookie('cookie_accepted', 'true', 365); // Cookie valid for one year
+        document.getElementById('cookie-banner').style.display = 'none';
+    });
+</script>

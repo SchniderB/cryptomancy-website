@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Maintenance</title>
+
+    <!-- Load CSS dependencies -->
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/maintenance.css') }}">
+
+    <!-- Load JavaScript dependencies -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
+    <script
+            src="https://code.jquery.com/jquery-3.3.1.js"
+            integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+            crossorigin="anonymous">
+    </script>
+</head>
+<body>
+<div id="maintenance-page">
+    <div id="maintenance-form">
+        <label>
+            Maintenance
+        </label>
+        <img src="{{ url_for('static', filename='img/abstract-floating-triangles3.png') }}" alt="Logo of the application">
+        <p>
+            Cryptomancy is currently down for maintenance.
+        </p>
+        <p>
+            We expect to be back in a couple of hours. Thank you for your patience!
+        </p>
+    </div>
+</div>
+</body>
+</html>

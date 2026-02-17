@@ -1,0 +1,46 @@
+#page_content {
+    padding-top: 80px;
+    color: #514680;
+}
+
+#page_content h3,
+#page_content h2 {
+    margin-bottom: 30px;
+}
+
+#terms-and-conditions {
+    padding-bottom: 0px;
+}
+
+.listing-points {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+.listing-points div {
+    margin: 0 0;
+}
+
+
+@media (min-width: 896px){
+
+
+}
+
+@media (min-width: 1100px){
+
+    .white_section {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    .grey_section {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home Page</title>
+
+    <!-- Load CSS dependencies -->
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/header.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/footer.css') }}">
+
+    <!-- Load JavaScript dependencies -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
+    <script
+            src="https://code.jquery.com/jquery-3.3.1.js"
+            integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+            crossorigin="anonymous">
+    </script>
+</head>
+<body>
+
+    <!-- Start header -->
+    <div id="header_home">
+	    {% include 'header.html' %}
+    </div>
+    <!-- End header -->
+
+    <div id="page_content">
+        <!-- Start of header image -->
+        <section id="header-image-div">
+            <img src="{{ url_for('static', filename='img/abstract-floating-triangles3.png') }}" alt="Header background image" id="header-image">
+            <div id="header-image-text">
+                <h3>
+                    Optimize your trading strategy
+                </h3>
+                <p>
+                    Centralize your wallets, customize your dashboard of assets, automate your trading strategy and share your favorite ideas with the community.
+                </p>
+            </div>
+            <div id="mockup-home">
+                <img src="{{ url_for('static', filename='img/home_mockup1.png') }}" alt="Phone mockup 1" id="phone-mockup1">
+                <img src="{{ url_for('static', filename='img/home_mockup2.png') }}" alt="Phone mockup 1" id="phone-mockup2">
+            </div>
+        </section>
+        <!-- End of header image -->
+        
+        <!-- Start core of the page -->
+        <section id="why_app_section" class="white_section">
+            <h3 class="home_title">Why Cryptomancy</h3>
+            <p>
+                Make full use of the flexibility and simplicity of Cryptomancy. Tailor the application to meet your most fancy needs and habits with little effort. Select which bits of information you need the most and ask for what you need!
+            </p>
+            <div id="four-pillars">
+                <div>
+                    <img src="{{ url_for('static', filename='img/centralized.png') }}" alt="Centralization icon" class="pillar-icon">
+                    <h4>Centralization</h4>
+                    <p class="four-pillars-text">
+                        Centralize your metrics of interest and wallets to optimize your trading strategy
+                    </p>
+                </div>
+                <div>
+                    <img src="{{ url_for('static', filename='img/filter.png') }}" alt="Filtering icon" class="pillar-icon">
+                    <h4>Filtering</h4>
+                    <p class="four-pillars-text">
+                        Focus only on your cryptocurrencies and metrics of interest. Set your own custom notifications
+                    </p>
+                </div>
+                <div>
+                    <img src="{{ url_for('static', filename='img/automation.png') }}" alt="Automation icon" class="pillar-icon">
+                    <h4>Automation</h4>
+                    <p class="four-pillars-text">
+                        Make your own trading bot and let it work for your own profit
+                    </p>
+                </div>
+                <div>
+                    <img src="{{ url_for('static', filename='img/deal.png') }}" alt="Collaboration icon" class="pillar-icon">
+                    <h4>Collaboration</h4>
+                    <p class="four-pillars-text">
+                        Earn an interest when you refer a friend and request new features
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="app_section" class="grey_section">
+            <h3 class="home_title">Cryptomancy</h3>
+            <div id="app_section-parent">
+                <div>
+                    <h4>System requirements</h4>
+                    <ul id="system-requirements">
+                        <li>Android API version 19 to current</li>
+                        <li>25 Mb of free space</li>
+                        <li>Internet access</li>
+                    </ul>
+                </div>
+                <div class="download-div">
+                    <a id="download-button" class="download-button" href="{{ url_for('static', filename='download/Cryptomancy_v1.0.0.apk') }}" download="Cryptomancy_v1.0.0.apk">Download</a>
+                    <p id="app-version">Cryptomancy version alpha 1.0.0</p>
+                </div>
+            </div>
+            <p id="tutorial-link">
+                Follow our <a href="getStarted.html">tutorial</a> to get an overview of all the proposed features or if you want to try Cryptomancy on iOS !
+            </p>
+        </section>
+        <section id="support_section" class="white_section">
+            <h3 class="home_title">Support Us !</h3>
+            <div id="support_section-parent">
+                <div>
+                    <ul>
+                        <li>Follow Cryptomancy on <a href="http://instagram.com/">Instagram</a> and <a href="https://twitter.com/">Twitter</a> to support the project</li>
+                        <li>Patronize your friends on our platform to get 25% of all the benefit they bring to the platform</li>
+                        <li>Donate to help us improve Cryptomancy and prioritize the development of your favorite feature in our Poll!</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="download-div">
+                        <a id="donate-button" class="download-button" href="{{ url_for('home_page') }}">Donate</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- End core of the page -->
+
+        <!-- Start footer -->
+        <section id="footer">
+		{% include 'footer.html' %}
+	</section>
+        <!-- End footer -->
+    </div>
+
+</body>
+
+<!-- Header transparency -->
+<script>
+    $('#header').addClass('nav-transparent');
+    window.onscroll = function() {
+        let posY = this.scrollY;
+        if (posY < 500)
+            $('#header').addClass('nav-transparent');
+        else
+            $('#header').removeClass('nav-transparent');
+    }
+</script>
+
+</html>
+<!--
+ To cite in the credit section of the website:
+ Logo images:
+ https://www.flaticon.com/free-icons/centralized
+ https://www.flaticon.com/free-icons/filter
+ https://www.flaticon.com/free-icons/automation
+ https://www.flaticon.com/free-icons/collaboration
+ -->

@@ -1,0 +1,42 @@
+version: '3.9'
+
+networks:
+  app_network:
+    driver: bridge
+
+services:
+  app:
+    build:
+      context: .
+    ports:
+      - "8090:5000"
+    restart: always
+    command: ["python", "run_prod.py", "5000"]
+    networks:
+      - app_network
+
+  mongodb:
+    image: mongo:8.0.3
+    container_name: mongodb
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USERNAME}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    ports:
+      - "27017:27017"
+    volumes:
+      - ${MONGO_DATA_PATH:-mongodb_data}:/data/db
+    networks:
+      - app_network
+
+  api:
+    build:
+      context: ./api  # Adjust path if necessary
+      dockerfile: Dockerfile-api
+    ports:
+      - "5001:5000"  # Expose the API on port 5001
+    networks:
+      - app_network
+    depends_on:
+      - mongodb  # Ensure MongoDB starts before the API
+    env_file:
+      - .env

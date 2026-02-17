@@ -1,0 +1,151 @@
+#our-story {
+    padding-top: 130px;
+}
+
+#our-story h3 {
+    margin-bottom: 30px;
+}
+
+#our-story p {
+    text-align: justify;
+    color: #514680;
+}
+
+#why-app {
+
+}
+
+#why-app h3 {
+    margin-bottom: 30px;
+}
+
+#why-app p {
+    text-align: justify;
+    color: #514680;
+}
+
+#how-achieve {
+
+}
+
+#how-achieve h3 {
+    margin-bottom: 30px;
+}
+
+#how-achieve p {
+    text-align: justify;
+    color: #514680;
+}
+
+#who-we-are {
+
+}
+
+#who-we-are h3 {
+    margin-bottom: 30px;
+}
+
+#who-we-are p {
+    text-align: justify;
+    color: #514680;
+}
+
+.four-pillars-about {
+    text-align: center;
+    width: 100%;
+    padding-top: 30px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.pillar-icon-about {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    box-shadow: 3px 4px 8px 0px rgba(0,0,0,0.4);
+    -webkit-box-shadow: 3px 4px 8px 0px rgba(0,0,0,0.4);
+    -moz-box-shadow: 3px 4px 8px 0px rgba(0,0,0,0.4);
+    margin: auto;
+    margin-bottom: 15px;
+    display: flex;
+}
+
+.four-pillars-about img {
+    height: 50px;
+    width: 50px;
+    margin: auto;
+}
+
+.about-text {
+    text-align: center;
+    width: 100%;
+    padding-top: 30px;
+    margin-bottom: 15px;
+}
+
+.about-text img {
+    height: 200px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+#boris2 {
+    display: none;
+    margin-left: 30px;
+}
+
+@media (min-width: 896px){
+    .four-pillars-about {
+        display: flex;
+        align-items: center;
+    }
+
+    .pillar-icon-about {
+        flex-shrink: 0;
+        margin-right: 30px;
+    }
+
+    .about-text {
+        display: flex;
+        align-items: center;
+    }
+
+    .about-text img {
+        flex-shrink: 0;
+        margin-right: 30px;
+    }
+
+    #boris1 {
+        display: none;
+    }
+
+    #boris2 {
+        display: inline-block;
+        margin-left: 30px;
+    }
+
+}
+
+@media (min-width: 1100px){
+
+    #our-story {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    #why-app {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    #how-achieve {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+    #who-we-are {
+        padding-left: 10%;
+        padding-right: 10%;
+    }
+
+}

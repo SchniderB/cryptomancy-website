@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+
+    <!-- Load CSS dependencies -->
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-grid.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-reboot.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/bootstrap-utilities.rtl.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/header.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/about-us.css') }}">
+    <link rel="stylesheet" media="screen" type="text/css" href="{{ url_for('static', filename='css/footer.css') }}">
+
+
+    <!-- Load JavaScript dependencies -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/favicon.png') }}">
+    <script
+            src="https://code.jquery.com/jquery-3.3.1.js"
+            integrity="sha256-2Kok7MbOyxpgUVvAk/HJ2jigOSYS2auK4Pfzbm7uH60="
+            crossorigin="anonymous">
+    </script>
+
+</head>
+<body>
+
+    <!-- Start header -->
+    <div id="header_home">
+        {% include 'header.html' %}
+    </div>
+    <!-- End header -->
+
+    <div id="page_content">
+
+        <!-- Start core of the page -->
+        <section id="our-story" class="white_section">
+            <h3 class="home_title">Our Story</h3>
+            <p>
+                Cryptomancy was born of its founders’ experience in retail investing. We lacked the proper knowledge and data, and even when we had them, we did not have time to use them efficiently. The platforms we used were overwhelming and offered limited flexibility. We often had to juggle across tools and platforms in order to implement our strategies, forcing us to track assets over dozens of different accounts.
+            </p>
+            <p>
+                Being programming geeks, we decided to take up the challenge, and create a solution that would tackle those frustrating issues, an app for casual investors, by casual investors.
+            </p>
+            <p>
+                <b>Our mission?</b> To centralize the cryptocurrency investor tools and adjust them to meet your needs as a cryptocurrency addict, trader or long-term investor.
+            </p>
+        </section>
+        <section id="why-app" class="grey_section">
+            <h3 class="home_title">Why Cryptomancy ?</h3>
+            <p>
+                Cryptomancy has been developed with the sole purpose of centralizing all the essential tools and metrics a casual investor needs within a single application. We offer a simple and fully customizable interface and we let you track your favorite assets, centralize your wallets scattered over the internet, and get access to the latest news.
+            </p>
+            <p>
+                Our call to you is to make full use of the flexibility and simplicity we offer. Tailor the application to meet your most fancy needs and habits with little effort. Select which bits of information you need the most. Most of all, let us know what you need!
+            </p>
+        </section>
+        <section id="how-achieve" class="white_section">
+            <h3 class="home_title">How we achieve it ?</h3>
+            <p>
+                Cryptomancy's strategy is based on four pillars that define the focus of the application:
+            </p>
+            <div class="four-pillars-about">
+                <div class="pillar-icon-about">
+                    <img src="{{ url_for('static', filename='img/centralized.png') }}" alt="Centralization icon">
+                </div>
+                <p>
+                    <b>Centralization:</b> We strive to provide you with all the metrics and statistics necessary to efficiently monitor your favorite cryptocurrencies. With simple settings, you can keep track of all your investments and monitor your wallets to facilitate the optimization of your strategy and the fulfillment of your objectives.
+                </p>
+            </div>
+            <div class="four-pillars-about">
+                <div class="pillar-icon-about">
+                    <img src="{{ url_for('static', filename='img/filter.png') }}" alt="Filtering icon">
+                </div>
+                <p>
+                    <b>Filtering:</b> Make your user experience unique, by leveraging our completely customizable cryptocurrency dashboard. Focus on your cryptocurrencies of interest and spare your efforts by monitoring only metrics which are essential to you. Catch all the market dips and pumps, via the use of a fully customizable notification and news system.
+                </p>
+            </div>
+            <div class="four-pillars-about">
+                <div class="pillar-icon-about">
+                    <img src="{{ url_for('static', filename='img/automation.png') }}" alt="Automation icon">
+                </div>
+                <p>
+                    <b>Automation:</b> Sit back and let our subscription-free trading bot BUY the dips and SELL the pumps for you. With limited time and effort, you can even implement your own trading parameters into our trading bot and thereby grow your investing income with a complementary and autonomous strategy.
+                </p>
+            </div>
+            <div class="four-pillars-about">
+                <div class="pillar-icon-about">
+                    <img src="{{ url_for('static', filename='img/deal.png') }}" alt="Collaboration icon">
+                </div>
+                <p>
+                    <b>Collaboration:</b> Make your own contribution to Cryptomancy, by bringing new active users, and earn an interest for life on the benefit they generate for Cryptomancy. Share your ideas of new developments using our poll system and empower the community with your own innovative features.
+                </p>
+            </div>
+        </section>
+        <section id="who-we-are" class="grey_section">
+            <h3 class="home_title">Who we are ?</h3>
+            <div class="about-text">
+                <img src="{{ url_for('static', filename='img/arnaud.jpg') }}" alt="Arnaud's picture">
+                <p>
+                    <b>The economist:</b> Being a passionate video game player from an early age, I have always been curious about programming and IT. My studies and experience in economics taught me about investing and the innovations brought by blockchains and cryptocurrencies, and developing Cryptomancy is an inspiring way for me to combine those two interests. With the App, I aim to facilitate the work of non-professional investors like me.
+                </p>
+            </div>
+            <div class="about-text">
+                <img id="boris1" src="{{ url_for('static', filename='img/boris.jpg') }}" alt="Boris' picture">
+                <p>
+                    <b>The bioinformatician:</b> Playing all kinds of video games since my early days, I have quickly developed a marked interest for computers and smart-phones. After studying Biology and Bioinformatics for five years, I had the chance to embark on a three-year adventure in the field of personalized medicine, which sparked my interest for software development and entrepreneurship. Subsequently, many passionate discussions and meditations arose and eventually gave rise to Cryptomancy.
+                </p>
+                <img id="boris2" src="{{ url_for('static', filename='img/boris.jpg') }}" alt="Boris' picture">
+            </div>
+        </section>
+        <!-- End core of the page -->
+
+        <!-- Start footer -->
+        <section id="footer">
+            {% include 'footer.html' %}
+        </section>
+        <!-- End footer -->
+    </div>
+
+</body>
+</html>
